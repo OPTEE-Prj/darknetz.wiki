@@ -72,3 +72,11 @@ ta/include/user_ta_header_defines.h
 /* Provisioned heap size for TEE_Malloc() and friends */
 #define TA_DATA_SIZE			(15 * 1024 * 1024)
 ```
+
+
+qemu_v8.mk 파일
+```
+CFG_TEE_RAM_VA_SIZE ?= 0x02000000  # 32 MiB로 설정
+CFG_TEE_RAM_SIZE ?= 0x02000000     # 32 MiB로 설정
+```
+
