@@ -76,6 +76,8 @@ ta/include/user_ta_header_defines.h
 
 qemu_v8.mk 파일
 ```
+QEMU_MEM ?= 2048  # 2GB 메모리 할당
+
 CFG_TEE_RAM_VA_SIZE ?= 0x02000000  # 32 MiB로 설정
 CFG_TEE_RAM_SIZE ?= 0x02000000     # 32 MiB로 설정
 ```
