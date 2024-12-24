@@ -37,14 +37,15 @@ VOCdevkit          labels
 ```
 ===================================================================================================
 ```
-cfg$ cat coco.data
+manjaecho@BOOK-ONJSU68FMQ:~/devel/optee64/out-br/target/root/cfg$ cat coco.data
 classes= 80
-train  = /home/pjreddie/data/coco/trainvalno5k.txt
-valid  = coco_testdev
+train  = /mnt/host/share/mjcho/data/train.txt
+valid  = /mnt/host/share/mjcho/data/valid.txt
 #valid = data/coco_val_5k.list
-names = data/coco.names
-backup = /home/pjreddie/backup/
+names = /mnt/host/share/mjcho/data/coco.names
+backup = /mnt/host/share/mjcho/backup
 eval=coco
+
 ```
 ```
 cfg$ cat yolov3-tiny.cfg
