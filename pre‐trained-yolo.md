@@ -18,6 +18,16 @@ drwxr-xr-x  3 manjaecho manjaecho     4096 Jul  6 10:47 models/
 -rw-r--r--  1 manjaecho manjaecho 35434956 Dec  8  2023 yolov3-tiny.weights
 ```
 ```
+cfg$ cat coco.data
+classes= 80
+train  = /home/pjreddie/data/coco/trainvalno5k.txt
+valid  = coco_testdev
+#valid = data/coco_val_5k.list
+names = data/coco.names
+backup = /home/pjreddie/backup/
+eval=coco
+```
+```
 cfg$ cat yolov3-tiny.cfg
 [net]
 # Testing
