@@ -234,7 +234,34 @@ ignore_thresh = .7
 truth_thresh = 1
 random=1
 ```
+```
+layer     filters    size              input                output
+    0 conv     
+    1 max
+    2 conv
+    3 max
+    4 conv
+    5 max
+    6 conv
+    7 max
+    8 conv
+    9 max
+   10 conv
+   11 max
+   12 conv
+   13 conv
+   14 conv
+   15 conv  (yolo layer index:16)
+   16 yolo
+   17 route
+   18 conv
+   19 upsample
+   20 route
+   21 conv
+   22 conv
+   23 yolo
 
+```
 
 
 
