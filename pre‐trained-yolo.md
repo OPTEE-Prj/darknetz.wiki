@@ -48,14 +48,14 @@ eval=coco
 
 ```
 ```
-cfg$ cat yolov3-tiny.cfg
+manjaecho@BOOK-ONJSU68FMQ:~/devel/optee64/out-br/target/root/cfg$ cat yolov3-tiny.cfg
 [net]
 # Testing
 batch=1
 subdivisions=1
 # Training
-# batch=64
-# subdivisions=2
+batch=64
+subdivisions=2
 width=416
 height=416
 channels=3
