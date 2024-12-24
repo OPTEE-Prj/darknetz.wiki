@@ -17,6 +17,24 @@ drwxr-xr-x  5 manjaecho manjaecho     4096 Jul  6 10:47 data/
 drwxr-xr-x  3 manjaecho manjaecho     4096 Jul  6 10:47 models/
 -rw-r--r--  1 manjaecho manjaecho 35434956 Dec  8  2023 yolov3-tiny.weights
 ```
+**Sharing folder**
+```
+# pwd
+/mnt/host/share
+# ls -al
+total 24
+drwxr-xr-x    6 1000     1000          4096 Aug 10 01:50 .
+drwxr-xr-x   23 1000     1000          4096 Dec 24 14:20 ..
+drwxr-xr-x    2 1000     1000          4096 Aug  9 12:53 bakup
+drwxr-xr-x    5 1000     1000          4096 Aug 10 01:50 darknetz
+drwxr-xr-x    4 1000     1000          4096 Aug  9 13:44 manjae
+drwxr-xr-x    6 1000     1000          4096 Aug  9 14:00 root
+# cd manjae/
+# ls
+2007_test.txt      darknet53.conv.74  train.txt
+VOCdevkit          labels
+#
+```
 ```
 cfg$ cat coco.data
 classes= 80
